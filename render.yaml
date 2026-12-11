@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: techsprint-quiz
+    runtime: node
+    plan: starter
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/state
+    envVars:
+      - key: NODE_VERSION
+        value: 20
+      - key: ADMIN_PIN
+        generateValue: true
+      - key: DATA_DIR
+        value: /var/data
+    disk:
+      name: techsprint-data
+      mountPath: /var/data
+      sizeGB: 1

@@ -1,0 +1,14 @@
+[
+  {
+    "text": "Replace this with your question",
+    "options": [
+      "Option A",
+      "Option B",
+      "Option C",
+      "Option D"
+    ],
+    "answer": "A",
+    "difficulty": "Easy",
+    "seconds": 60
+  }
+]
